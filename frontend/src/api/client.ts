@@ -17,7 +17,8 @@ export async function apiFetch<T>(
   const token = localStorage.getItem('token');
   const headers = new Headers(options.headers);
   if (token) headers.set('Authorization', `Bearer ${token}`);
-  if (options.body) headers.set('Content-Type', 'application/json');
+  if (options.body && options.body)
+    headers.set('Content-Type', 'application/json');
 
   const response = await fetch(`${BASE_URL}${path}`, { ...options, headers });
   if (!response.ok) {

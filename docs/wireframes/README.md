@@ -11,19 +11,20 @@ Este documento liga cada ecrã às histórias de utilizador que ele cobre. Cada 
 | [Registo – Passo 2 (Gostos)](#3-registo--passo-2-gostos) | US-10, US-11 | US-08, US-16 |
 | [Descobrir livros](#4-descobrir-livros) | US-01, US-02, US-03, US-04, US-05, US-16, US-17 | US-08 |
 | [A minha estante](#5-a-minha-estante) | US-06, US-09 | US-18, US-19 |
-| [Ações do livro](#6-ações-do-livro) | US-07, US-08, US-18, US-19 | — |
-| [Perfil de leitor](#7-perfil-de-leitor) | US-14 | US-10, US-15 |
-| [Sem wireframe](#8-histórias-sem-wireframe) | US-15 | — |
+| [Avaliação do livro](#6-avaliação-do-livro) | US-04, US-07, US-08, US-11, US-19 | — |
+| [Ações do livro](#7-ações-do-livro) | US-07, US-08, US-18, US-19 | — |
+| [Perfil de leitor](#8-perfil-de-leitor) | US-14 | US-10, US-15 |
+| [Apagar conta](#9-apagar-conta) | US-15 | — |
 
 ---
 
 ## 1. Iniciar sessão
 
 **Mobile**
-![Iniciar sessão (mobile)](<mobile/Container (Iniciar sessão).png>)
+![Iniciar sessão (mobile)](mobile-final/Iniciar-sessão-Final.png)
 
 **PC**
-![Iniciar sessão (PC)](pc/Login.png)
+![Iniciar sessão (PC)](pc-final/Iniciar-sessão-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
@@ -34,10 +35,10 @@ Este documento liga cada ecrã às histórias de utilizador que ele cobre. Cada 
 ## 2. Registo
 
 **Mobile**
-![Registo (mobile)](mobile/Registo.png)
+![Registo (mobile)](mobile-final/Registo-Final.png)
 
 **PC**
-![Registo (PC)](pc/Registo.png)
+![Registo (PC)](pc-final/Registo-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
@@ -50,10 +51,10 @@ Este documento liga cada ecrã às histórias de utilizador que ele cobre. Cada 
 ## 3. Registo – Passo 2 (Gostos)
 
 **Mobile**
-![Registo – Passo 2 (Gostos) (mobile)](mobile/Registo–Passo-2(Gostos).png)
+![Registo – Passo 2 (Gostos) (mobile)](mobile-final/Registo-Passo-2-Gostos-Final.png)
 
 **PC**
-![Gostos (PC)](<pc/Os teus Gostos.png>)
+![Gostos (PC)](pc-final/Os-teus-gostos-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
@@ -67,10 +68,10 @@ Este documento liga cada ecrã às histórias de utilizador que ele cobre. Cada 
 ## 4. Descobrir livros
 
 **Mobile**
-![Descobrir livros (mobile)](mobile/Descobrir-livros.png)
+![Descobrir livros (mobile)](mobile-final/Descobrir-livros-Final.png)
 
 **PC**
-![Descobrir (PC)](pc/Descobrir.png)
+![Descobrir (PC)](pc-final/Descobrir-livros-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
@@ -91,10 +92,10 @@ Correspondência entre botões e histórias: **Passar** → US-03, **Voltar** �
 ## 5. A minha estante
 
 **Mobile**
-![A minha estante (mobile)](mobile/A-minha-estante.png)
+![A minha estante (mobile)](mobile-final/A-minha-estante-Final.png)
 
 **PC**
-![A minha estante (PC)](<pc/A minha estante.png>)
+![A minha estante (PC)](pc-final/A-minha-estante-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
@@ -105,32 +106,47 @@ Correspondência entre botões e histórias: **Passar** → US-03, **Voltar** �
 
 ---
 
-## 6. Ações do livro
+## 6. Avaliação do livro
 
 **Mobile**
-![Ações do livro (mobile)](mobile/Ações-do-livro.png)
+![Avaliação do livro (mobile)](mobile-final/Avaliação-do-livro-Final.png)
 
 **PC**
-![Opções livro estante (PC)](<pc/Opções livro estante.png>)
+![Avaliação do livro (PC)](pc-final/Avaliação-do-livro-PC-Final.png)
+
+| ID | Épico | História | Critérios de aceitação |
+|---|---|---|---|
+| US-08 | Os meus livros | Como leitor, quero marcar um livro como lido e dar-lhe uma nota para registar o que achei. | Aparece uma janela com 0,5 a 5 estrelas, em passos de meia estrela, e a opção de saltar.<br>A nota fica guardada e aparece no livro, no separador Lidos.<br>Se saltar a avaliação, o livro fica marcado como lido, sem nota. |
+| US-19 | Os meus livros | Como leitor, quero terminar a leitura de um livro e escrever uma review para registar o que achei. | Ao escolher "terminei", o livro passa de A ler para Lidos.<br>Aparece a janela de avaliação com um campo de texto opcional para a review.<br>A review fica guardada e aparece no livro, no separador Lidos.<br>Só eu vejo as minhas reviews. |
+
+Esta janela é invocada pelos ecrãs: **Descobrir livros** (US-04), **Ações do livro** (US-07, US-18), **Registo – Passo 2** (US-11).
+
+---
+
+## 7. Ações do livro
+
+**Mobile**
+![Ações do livro (mobile)](mobile-final/Ações-do-livro-Final.png)
+
+**PC**
+![Opções livro estante (PC)](pc-final/Ações-do-livro-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
 | US-07 | Os meus livros | Como leitor, quero tirar um livro da lista "para ler" para manter a lista só com o que ainda quero ler. | Ao escolher remover, pergunto se já li o livro ou se deixei de querer lê-lo.<br>Se escolher "deixei de querer lê-lo", o livro sai da lista e não volta ao deck.<br>Se escolher "já li", avança para a US-08. |
-| US-08 | Os meus livros | Como leitor, quero marcar um livro como lido e dar-lhe uma nota para registar o que achei. | Aparece uma janela com 0,5 a 5 estrelas, em passos de meia estrela, e a opção de saltar.<br>A nota fica guardada e aparece no livro, no separador Lidos.<br>Se saltar a avaliação, o livro fica marcado como lido, sem nota. |
 | US-18 | Os meus livros | Como leitor, quero marcar um livro como "a ler" para acompanhar o que estou a ler agora. | Posso mover um livro de Para ler para A ler.<br>O livro aparece no separador A ler, com a data em que comecei.<br>Posso ter mais do que um livro a ler ao mesmo tempo. |
-| US-19 | Os meus livros | Como leitor, quero terminar a leitura de um livro e escrever uma review para registar o que achei. | Ao escolher "terminei", o livro passa de A ler para Lidos.<br>Aparece a janela de avaliação da US-08, com um campo de texto opcional para a review.<br>A review fica guardada e aparece no livro, no separador Lidos.<br>Só eu vejo as minhas reviews. |
 
 Correspondência entre opções e histórias: **Mover para "A ler"** → US-18, **Marcar como "Lido"** e **Dar nota** → US-08, **Escrever review** → US-19, **Remover da estante** → US-07.
 
 ---
 
-## 7. Perfil de leitor
+## 8. Perfil de leitor
 
 **Mobile**
-![Perfil de leitor (mobile)](mobile/Perfil-de-leitor.png)
+![Perfil de leitor (mobile)](mobile-final/Perfil-de-leitor-Final.png)
 
 **PC**
-![Perfil (PC)](pc/Perfil.png)
+![Perfil (PC)](pc-final/Perfil-de-leitor-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
@@ -140,18 +156,18 @@ Correspondência entre opções e histórias: **Mover para "A ler"** → US-18, 
 
 ---
 
-## 8. Histórias sem wireframe
+## 9. Apagar conta
+
+**Mobile**
+![Apagar conta (mobile)](mobile-final/Apagar-conta-Final.png)
+![Conta apagada (mobile)](mobile-final/Conta-apagada-Final.png)
+
+**PC**
+![Apagar conta (PC)](pc-final/Apagar-conta-PC-Final.png)
+![Conta apagada (PC)](pc-final/Conta-apagada-PC-Final.png)
 
 | ID | Épico | História | Critérios de aceitação |
 |---|---|---|---|
 | US-15 | Conta | Como leitor, quero apagar a minha conta para remover os meus dados da app. | A app pede confirmação antes de apagar.<br>A conta, os swipes e as notas são apagados.<br>Depois de apagar, não consigo iniciar sessão com esse e-mail. |
 
 ---
-
-## 9. Diferenças entre wireframes e histórias
-
-Pontos a resolver, num lado ou no outro:
-
-- **Separador em falta:** a estante tem "Quero ler", "A ler" e "Lidos", mas a US-06 e a US-09 precisam de um separador Rejeitados.
-- **Nomes diferentes:** as histórias dizem "para ler" e os wireframes dizem "Quero ler".
-- **Falta a janela de avaliação:** não há wireframe da janela de estrelas usada pela US-04, US-07, US-08, US-11 e US-19.
