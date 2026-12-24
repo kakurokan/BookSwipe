@@ -376,8 +376,8 @@ export const handlers = [
     if (mockUsers.find((p) => p.email === body.email) !== undefined) {
       return HttpResponse.json(
         {
-          code: 'Conflict',
-          message: 'An account with the corresponding email already exist',
+          code: 'EMAIL_ALREADY_USED',
+          message: 'An account with this e-mail already exists',
         },
         { status: 409 },
       );
