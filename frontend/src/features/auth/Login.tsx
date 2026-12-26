@@ -41,14 +41,16 @@ export default function Login() {
         return;
       }
 
+      setIssubmitting(true);
+
       const response = await apiFetch<components['schemas']['AuthResponse']>(
         '/auth/login',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            email: email,
-            password: password,
+            email: rightFormat.data.email,
+            password: rightFormat.data.password,
           }),
         },
       );
@@ -56,15 +58,15 @@ export default function Login() {
       navigate('/swipe');
     } catch (e) {
       if (e instanceof ApiError && e.status === 401) {
-        setError({ email: ['Credenciais inválidas '] });
+        setError({ form: ['E-mail ou palavra-passe incorretos'] });
       } else {
-        console.log(error);
+        console.log(e);
         setError({
           form: ['Não foi possível efetuar login. Tenta novamente.'],
         });
       }
     } finally {
-      setIssubmitting(true);
+      setIssubmitting(false);
     }
   }
 
